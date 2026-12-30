@@ -1,0 +1,486 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Track N Back 4x4, 52 Chewko Road, Mareeba QLD. Contact the team for automotive and 4x4 service enquiries.">
+<title>Track N Back 4x4 | Mareeba Queensland</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+ --black:#151817;
+ --dark:#202522;
+ --panel:#292e2a;
+ --orange:#ed762b;
+ --sand:#d8c8a8;
+ --cream:#f4f0e8;
+ --white:#fff;
+ --muted:#a5aaa5;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;background:#f5f4ef;color:#222824;line-height:1.65}
+a{text-decoration:none;color:inherit}
+button{font:inherit}
+.container{width:min(1160px,90%);margin:auto}
+.topbar{background:#101311;color:#c9cec9;padding:9px 0;font-size:11px}
+.topbar .container{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.topbar a:hover{color:var(--orange)}
+header{background:var(--black);color:white;position:sticky;top:0;z-index:20;border-bottom:1px solid #ffffff12}
+.nav{height:83px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:12px}
+.brand-mark{width:47px;height:47px;border:2px solid var(--orange);display:grid;place-items:center;color:var(--orange);font:800 21px 'Barlow Condensed';transform:skew(-7deg)}
+.brand-name{font:800 23px/.95 'Barlow Condensed';letter-spacing:1px;color:white;text-transform:uppercase}
+.brand-name small{display:block;font:700 9px 'DM Sans';letter-spacing:3px;color:var(--orange);margin-top:7px}
+.navlinks{display:flex;align-items:center;gap:26px;font-size:11px;font-weight:700;letter-spacing:1px}
+.navlinks a:hover{color:var(--orange)}
+.nav-cta,.btn{display:inline-block;background:var(--orange);color:#171a18;padding:13px 21px;font-size:11px;letter-spacing:1px;font-weight:800;transition:.25s}
+.nav-cta:hover,.btn:hover{background:#ff9a55;transform:translateY(-2px)}
+.menu-btn{display:none;background:none;color:white;border:0;font-size:25px;cursor:pointer}
+.hero{min-height:690px;display:flex;align-items:center;position:relative;background:linear-gradient(90deg,rgba(13,17,15,.94),rgba(13,17,15,.68),rgba(13,17,15,.12)),url('https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=2000&q=85') center/cover}
+.hero-content{max-width:700px;color:white;padding:105px 0}
+.eyebrow{color:var(--orange);font-size:11px;font-weight:800;letter-spacing:3px;text-transform:uppercase;margin-bottom:18px}
+.hero h1{font:900 clamp(52px,8vw,95px)/.98 'Barlow Condensed';text-transform:uppercase;letter-spacing:1px;margin-bottom:25px}
+.hero h1 span{color:var(--orange)}
+.hero p{font-size:15px;color:#d0d5d0;max-width:550px;margin-bottom:30px}
+.hero-actions{display:flex;gap:13px;flex-wrap:wrap}
+.btn-outline{display:inline-block;padding:12px 21px;border:1px solid #fff;color:white;font-size:11px;font-weight:800;letter-spacing:1px}
+.btn-outline:hover{background:white;color:#171a18}
+.hero-meta{border-top:1px solid #ffffff44;margin-top:55px;padding-top:20px;font-size:10px;letter-spacing:2px;color:#c7cbc7}
+.section-label{font-size:11px;font-weight:800;letter-spacing:3px;color:var(--orange);margin-bottom:14px;text-transform:uppercase}
+h2{font:800 clamp(35px,5vw,54px)/1.05 'Barlow Condensed';text-transform:uppercase;color:var(--black);margin-bottom:20px}
+.intro{padding:100px 0;background:var(--cream)}
+.intro-grid{display:grid;grid-template-columns:1fr 1fr;gap:65px;align-items:center}
+.intro-photo{height:450px;position:relative}
+.intro-photo img{width:100%;height:100%;object-fit:cover}
+.intro-photo:after{content:"";position:absolute;inset:13px -13px -13px 13px;border:2px solid var(--orange);z-index:0;pointer-events:none}
+.intro-photo img{position:relative;z-index:1}
+.intro-copy p{font-size:14px;color:#68716b;margin-bottom:17px}
+.text-link{display:inline-block;margin-top:12px;color:#242a26;font-size:11px;font-weight:800;letter-spacing:1px;border-bottom:2px solid var(--orange);padding-bottom:5px}
+.stats{background:var(--orange);padding:35px 0}
+.stats-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.stat{text-align:center;color:#1c211e}
+.stat strong{display:block;font:800 26px 'Barlow Condensed';text-transform:uppercase}
+.stat span{font-size:11px;font-weight:600}
+.service-section{padding:100px 0;background:#fff}
+.section-head{text-align:center;max-width:690px;margin:0 auto 45px}
+.section-head p{font-size:14px;color:#788078}
+.service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.service-card{background:var(--black);color:white;overflow:hidden;transition:.3s}
+.service-card:hover{transform:translateY(-6px);box-shadow:0 15px 30px #0002}
+.service-photo{height:215px;overflow:hidden}
+.service-photo img{width:100%;height:100%;object-fit:cover;transition:.5s}
+.service-card:hover img{transform:scale(1.05)}
+.service-content{padding:24px}
+.service-content h3{font:700 23px 'Barlow Condensed';text-transform:uppercase;color:var(--orange);margin-bottom:8px}
+.service-content p{font-size:12px;color:#c3c9c3}
+.service-note{font-size:10px;color:#a6ada6;margin-top:13px}
+.service-bottom{text-align:center;margin-top:40px}
+.service-bottom p{font-size:13px;color:#747d76;margin-bottom:15px}
+.dark-band{padding:90px 0;background:#1c211e;color:white}
+.dark-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}
+.dark-band h2{color:white}
+.dark-band p{font-size:14px;color:#bdc5bd;margin-bottom:15px}
+.dark-photo{height:380px}
+.dark-photo img{width:100%;height:100%;object-fit:cover}
+.dark-band .btn{margin-top:14px}
+.gallery{padding:100px 0;background:var(--cream)}
+.gallery-grid{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:185px;gap:11px}
+.gallery-grid figure{position:relative;overflow:hidden}
+.gallery-grid figure:first-child{grid-column:span 2;grid-row:span 2}
+.gallery-grid img{width:100%;height:100%;object-fit:cover;transition:.5s}
+.gallery-grid figure:hover img{transform:scale(1.07)}
+.gallery-grid figure:after{content:"";position:absolute;inset:50% 0 0;background:linear-gradient(transparent,#0008)}
+.gallery-grid figcaption{position:absolute;bottom:12px;left:13px;color:white;font-size:11px;font-weight:700;z-index:1}
+.gallery-note{text-align:center;color:#8b918b;font-size:11px;margin-top:20px}
+.why{padding:100px 0;background:#fff}
+.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:25px;margin-top:40px}
+.why-card{padding:26px;background:var(--cream);border-top:3px solid var(--orange)}
+.why-number{font:800 34px 'Barlow Condensed';color:var(--orange);margin-bottom:10px}
+.why-card h3{font:700 22px 'Barlow Condensed';text-transform:uppercase;color:var(--black);margin-bottom:8px}
+.why-card p{font-size:12px;color:#758078}
+.contact{background:#e9e9e1;padding:100px 0}
+.contact-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:55px}
+.contact-intro{font-size:14px;color:#6b756d;margin-bottom:20px}
+.contact-item{display:flex;gap:15px;margin:25px 0}
+.contact-icon{width:44px;height:44px;flex-shrink:0;background:var(--black);color:var(--orange);display:grid;place-items:center;font-size:19px}
+.contact-item strong{display:block;font-size:11px;color:#232a25;margin-bottom:4px}
+.contact-item span,.contact-item a{font-size:13px;color:#69736c;overflow-wrap:anywhere}
+.social{display:inline-block;background:var(--black);color:white;padding:12px 18px;font-size:11px;font-weight:700;margin-top:10px}
+.map-frame{background:white;padding:9px;box-shadow:0 10px 30px #0001}
+.map{width:100%;height:390px;border:0;display:block}
+.directions{display:inline-block;margin-top:12px;font-size:11px;font-weight:800;border-bottom:2px solid var(--orange);padding-bottom:5px}
+.tech-promo{background:#e6e1d5;padding:80px 0}
+.tech-box{background:white;border-left:5px solid var(--orange);padding:50px;display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}
+.tech-box h2{font-size:37px}
+.tech-box p{font-size:13px;color:#69716b;margin-bottom:10px}
+.tech-price{font:43px 'Barlow Condensed';font-weight:800;color:var(--black);margin:15px 0}
+.tech-price small{font:12px 'DM Sans';font-weight:400;color:#727a73}
+.tech-benefits{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:22px 0;font-size:12px;color:#58635b}
+.tech-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.tech-actions a{padding:12px 15px;font-size:10px;letter-spacing:.5px;font-weight:800}
+.tech-primary{background:var(--black);color:white}
+.tech-secondary{border:1px solid var(--black);color:var(--black)}
+footer{background:#121614;color:#d1d7d1;padding:65px 0 25px}
+.footer-grid{display:grid;grid-template-columns:1.2fr .8fr 1fr;gap:40px;padding-bottom:40px}
+.footer-brand{font:800 27px 'Barlow Condensed';text-transform:uppercase;color:white;margin-bottom:14px}
+footer p,footer a{font-size:12px;color:#aeb8af}
+footer h4{font-size:11px;letter-spacing:2px;color:var(--orange);margin-bottom:17px}
+footer ul{list-style:none}
+footer li{margin:9px 0}
+footer a:hover{color:white}
+.footer-bottom{border-top:1px solid #ffffff20;padding-top:25px;text-align:center;color:#909a91;font-size:11px}
+.footer-bottom a{color:var(--orange)}
+.whatsapp{position:fixed;right:22px;bottom:22px;width:57px;height:57px;border-radius:50%;background:#20b965;color:white;display:grid;place-items:center;font-size:26px;z-index:30;box-shadow:0 5px 20px #0003}
+.popup{position:fixed;inset:0;background:#101411e8;z-index:100;display:flex;align-items:center;justify-content:center;padding:20px}
+.popup-card{background:#f5f4ef;max-width:470px;width:100%;padding:40px 34px;text-align:center;box-shadow:0 20px 70px #0005}
+.popup-logo{font:800 27px 'Barlow Condensed';text-transform:uppercase;color:var(--black)}
+.popup-kicker{font-size:10px;letter-spacing:3px;color:var(--orange);margin:6px 0 22px}
+.popup-card h2{font-size:31px}
+.popup-card p{font-size:13px;color:#68716b;margin:12px 0}
+.popup-contact{font-size:12px;margin:20px 0;color:#303932}
+.popup-contact a{color:#c65c20;font-weight:700}
+.popup-card .btn{width:100%;border:0;cursor:pointer;margin-top:10px}
+@media(max-width:850px){
+ .navlinks{display:none;position:absolute;top:83px;left:0;right:0;background:var(--black);padding:25px 5%;flex-direction:column;align-items:flex-start;box-shadow:0 10px 20px #0003}
+ .navlinks.show{display:flex}
+ .menu-btn{display:block}
+ .nav-cta{display:none}
+ .intro-grid,.dark-grid,.contact-grid,.tech-box{grid-template-columns:1fr}
+ .service-grid{grid-template-columns:repeat(2,1fr)}
+ .why-grid{grid-template-columns:repeat(2,1fr)}
+ .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:560px){
+ .hero{min-height:600px}
+ .hero-content{padding:80px 0}
+ .hero h1{font-size:58px}
+ .stats-grid{grid-template-columns:1fr}
+ .service-grid,.why-grid,.footer-grid{grid-template-columns:1fr}
+ .gallery-grid{grid-template-columns:repeat(2,1fr);grid-auto-rows:135px;gap:7px}
+ .gallery-grid figure:first-child{grid-column:span 2;grid-row:span 2}
+ .intro,.service-section,.gallery,.why,.contact{padding:70px 0}
+ .intro-photo{height:320px}
+ .dark-photo{height:280px}
+ .map{height:300px}
+ .tech-box{padding:28px 22px}
+ .tech-box h2{font-size:31px}
+}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+ <div class="container">
+  <span>52 Chewko Rd, Mareeba QLD 4880, Australia</span>
+  <span><a href="tel:+61491117575">Call +61 491 117 575</a></span>
+ </div>
+</div>
+
+<header>
+ <div class="container nav">
+  <a class="brand" href="#home">
+   <div class="brand-mark">TN</div>
+   <div class="brand-name">Track N Back 4x4<small>MAREEBA · QUEENSLAND</small></div>
+  </a>
+  <nav class="navlinks" id="navLinks">
+   <a href="#home">HOME</a>
+   <a href="#about">ABOUT</a>
+   <a href="#services">SERVICES</a>
+   <a href="#gallery">GALLERY</a>
+   <a href="#contact">CONTACT</a>
+  </nav>
+  <a href="#contact" class="nav-cta">CONTACT US</a>
+  <button class="menu-btn" onclick="toggleMenu()" aria-label="Toggle navigation">☰</button>
+ </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+ <div class="container">
+  <div class="hero-content">
+   <div class="eyebrow">Mareeba · 4x4 Automotive</div>
+   <h1>Built For The Road.<br><span>Ready For Adventure.</span></h1>
+   <p>Welcome to Track N Back 4x4. Get in touch with the team in Mareeba for automotive and 4x4 service enquiries.</p>
+   <div class="hero-actions">
+    <a href="#contact" class="btn">GET IN TOUCH</a>
+    <a href="#services" class="btn-outline">EXPLORE THE WEBSITE</a>
+   </div>
+   <div class="hero-meta">AUTOMOTIVE · 4X4 · MAREEBA, QUEENSLAND</div>
+  </div>
+ </div>
+</section>
+
+<section class="intro" id="about">
+ <div class="container intro-grid">
+  <div class="intro-photo">
+   <img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=1100&q=85" alt="Four wheel drive vehicle on an outdoor adventure">
+  </div>
+  <div class="intro-copy">
+   <div class="section-label">WELCOME TO TRACK N BACK 4X4</div>
+   <h2>For Those Who Love The 4x4 Lifestyle.</h2>
+   <p>Whether your vehicle is part of your everyday routine or your next outdoor adventure, keeping it in good condition matters.</p>
+   <p>Track N Back 4x4 is located at 52 Chewko Road, Mareeba, Queensland. Contact the team directly to discuss your vehicle and the service you require.</p>
+   <p>This website concept provides a clear place for customers to discover the business and make an enquiry.</p>
+   <a href="#contact" class="text-link">CONTACT TRACK N BACK 4X4 →</a>
+  </div>
+ </div>
+</section>
+
+<section class="stats">
+ <div class="container stats-grid">
+  <div class="stat"><strong>4X4</strong><span>OFF-ROAD LIFESTYLE</span></div>
+  <div class="stat"><strong>MAREEBA</strong><span>LOCAL BUSINESS LOCATION</span></div>
+  <div class="stat"><strong>GET IN TOUCH</strong><span>DIRECT SERVICE ENQUIRIES</span></div>
+ </div>
+</section>
+
+<section class="service-section" id="services">
+ <div class="container">
+  <div class="section-head">
+   <div class="section-label">AUTOMOTIVE & 4X4</div>
+   <h2>Explore The Automotive World</h2>
+   <p>From everyday vehicle ownership to off-road adventures, this section highlights the automotive themes behind the Track N Back 4x4 website concept. Please contact the business to confirm specific services and capabilities.</p>
+  </div>
+  <div class="service-grid">
+   <article class="service-card">
+    <div class="service-photo"><img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=850&q=80" alt="Four wheel drive vehicle"></div>
+    <div class="service-content">
+     <h3>4x4 Vehicles</h3>
+     <p>Explore the world of four-wheel-drive vehicles and outdoor motoring.</p>
+     <div class="service-note">Illustrative automotive photograph</div>
+    </div>
+   </article>
+   <article class="service-card">
+    <div class="service-photo"><img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=850&q=80" alt="Automotive workshop and vehicle maintenance"></div>
+    <div class="service-content">
+     <h3>Vehicle Care</h3>
+     <p>Keeping your vehicle maintained is an important part of ownership.</p>
+     <div class="service-note">Illustrative automotive photograph</div>
+    </div>
+   </article>
+   <article class="service-card">
+    <div class="service-photo"><img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=850&q=80" alt="Automotive vehicle detail"></div>
+    <div class="service-content">
+     <h3>Automotive Lifestyle</h3>
+     <p>Celebrate the vehicles and experiences that make every journey memorable.</p>
+     <div class="service-note">Illustrative automotive photograph</div>
+    </div>
+   </article>
+  </div>
+  <div class="service-bottom">
+   <p>For details about available automotive services, contact the team directly.</p>
+   <a href="tel:+61491117575" class="btn">CALL +61 491 117 575</a>
+  </div>
+ </div>
+</section>
+
+<section class="dark-band">
+ <div class="container dark-grid">
+  <div>
+   <div class="section-label">THE 4X4 EXPERIENCE</div>
+   <h2>Adventure Begins When The Road Gets Interesting.</h2>
+   <p>From regional roads to the great outdoors, a 4x4 represents freedom, exploration and the spirit of adventure.</p>
+   <p>Have a vehicle-related enquiry? Speak directly with Track N Back 4x4 in Mareeba.</p>
+   <a href="#contact" class="btn">MAKE AN ENQUIRY</a>
+  </div>
+  <div class="dark-photo">
+   <img src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=1100&q=85" alt="Off-road vehicle exploring a scenic track">
+  </div>
+ </div>
+</section>
+
+<section class="gallery" id="gallery">
+ <div class="container">
+  <div class="section-head">
+   <div class="section-label">THE 4X4 GALLERY</div>
+   <h2>Built Around The Adventure</h2>
+   <p>Explore a collection of automotive, off-road and workshop-inspired imagery.</p>
+  </div>
+  <div class="gallery-grid">
+   <figure><img loading="lazy" src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=1100&q=85" alt="Four wheel drive adventure vehicle"><figcaption>Off-road adventures</figcaption></figure>
+   <figure><img loading="lazy" src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=700&q=80" alt="4x4 vehicle on a track"><figcaption>Explore further</figcaption></figure>
+   <figure><img loading="lazy" src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=700&q=80" alt="Automotive workshop"><figcaption>Automotive care</figcaption></figure>
+   <figure><img loading="lazy" src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=700&q=80" alt="Performance car"><figcaption>Vehicle details</figcaption></figure>
+   <figure><img loading="lazy" src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=700&q=80" alt="Car exterior"><figcaption>On the road</figcaption></figure>
+   <figure><img loading="lazy" src="https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=700&q=80" alt="Automotive vehicle"><figcaption>Automotive style</figcaption></figure>
+   <figure><img loading="lazy" src="https://images.unsplash.com/photo-1504215680853-026ed2a45def?auto=format&fit=crop&w=700&q=80" alt="Vehicle on a scenic road"><figcaption>Road trips</figcaption></figure>
+   <figure><img loading="lazy" src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=80" alt="Mountain landscape"><figcaption>Outdoor destinations</figcaption></figure>
+   <figure><img loading="lazy" src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=700&q=80" alt="Open outdoor landscape"><figcaption>Open roads</figcaption></figure>
+   <figure><img loading="lazy" src="https://images.unsplash.com/photo-1530046339160-ce3e530c7d2f?auto=format&fit=crop&w=700&q=80" alt="Automotive workshop scene"><figcaption>Workshop inspiration</figcaption></figure>
+   <figure><img loading="lazy" src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=700&q=80" alt="Car driving on road"><figcaption>Drive further</figcaption></figure>
+   <figure><img loading="lazy" src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=700&q=80" alt="Mountain scenery"><figcaption>Adventure awaits</figcaption></figure>
+  </div>
+  <p class="gallery-note">All photographs are illustrative stock images, not verified photographs of Track N Back 4x4, its workshop or customer vehicles.</p>
+ </div>
+</section>
+
+<section class="why">
+ <div class="container">
+  <div class="section-head">
+   <div class="section-label">YOUR AUTOMOTIVE ENQUIRY</div>
+   <h2>Start With A Conversation</h2>
+   <p>Whether you have a question or want to discuss your vehicle, getting in touch is simple.</p>
+  </div>
+  <div class="why-grid">
+   <div class="why-card">
+    <div class="why-number">01</div>
+    <h3>Get In Touch</h3>
+    <p>Call the business or send an enquiry to start the conversation.</p>
+   </div>
+   <div class="why-card">
+    <div class="why-number">02</div>
+    <h3>Discuss Your Vehicle</h3>
+    <p>Explain your vehicle requirements and the work you would like to discuss.</p>
+   </div>
+   <div class="why-card">
+    <div class="why-number">03</div>
+    <h3>Confirm The Details</h3>
+    <p>Speak with the team to confirm service suitability and the next steps.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="contact" id="contact">
+ <div class="container contact-grid">
+  <div>
+   <div class="section-label">CONTACT TRACK N BACK 4X4</div>
+   <h2>Let's Talk About Your Vehicle.</h2>
+   <p class="contact-intro">Have an automotive or 4x4-related enquiry? Contact the team using the details below.</p>
+   <div class="contact-item">
+    <div class="contact-icon">⌖</div>
+    <div><strong>BUSINESS ADDRESS</strong><span>52 Chewko Rd, Mareeba QLD 4880, Australia</span></div>
+   </div>
+   <div class="contact-item">
+    <div class="contact-icon">☎</div>
+    <div><strong>PHONE</strong><a href="tel:+61491117575">+61 491 117 575</a></div>
+   </div>
+   <a class="social" href="https://www.facebook.com/profile.php?id=100091088228612" target="_blank" rel="noopener">f &nbsp; FIND US ON FACEBOOK</a>
+  </div>
+  <div>
+   <div class="map-frame">
+    <iframe class="map" title="Track N Back 4x4 Mareeba map" loading="lazy" allowfullscreen src="https://www.google.com/maps?q=-17.0077139,145.4099925&output=embed"></iframe>
+   </div>
+   <a class="directions" href="https://www.google.com/maps/search/?api=1&query=-17.0077139%2C145.4099925" target="_blank" rel="noopener">GET DIRECTIONS →</a>
+  </div>
+ </div>
+</section>
+
+<section class="tech-promo">
+ <div class="container">
+  <div class="tech-box">
+   <div>
+    <div class="section-label">BUILD YOUR BUSINESS ONLINE</div>
+    <h2>LOVE THIS WEBSITE?</h2>
+    <h2 style="font-size:29px">We Can Build A Similar Or Even Better Website For You.</h2>
+    <p>Give your business a professional online presence with your own custom domain, such as <strong>yourbusiness.com.au</strong>.</p>
+    <div class="tech-price">A$299 <small>starting price · first year</small></div>
+    <p><strong>Renewal 60% OFF</strong></p>
+    <div class="tech-benefits">
+     <span>✓ Custom domain</span>
+     <span>✓ Brand protection</span>
+     <span>✓ 24/7 online presence</span>
+     <span>✓ Booking & enquiry management</span>
+     <span>✓ Organic visibility</span>
+     <span>✓ Mobile-friendly design</span>
+     <span>✓ Stronger credibility</span>
+     <span>✓ More business enquiries</span>
+    </div>
+    <div class="tech-actions">
+     <a class="tech-primary" href="https://wa.me/61342361236" target="_blank" rel="noopener">BUILD MY WEBSITE</a>
+     <a class="tech-secondary" href="https://technizen.com.au/pay299" target="_blank" rel="noopener">GET THIS TEMPLATE</a>
+     <a class="tech-secondary" href="https://technizen.com.au/promo" target="_blank" rel="noopener">BROWSE OTHER TEMPLATES</a>
+    </div>
+   </div>
+   <div>
+    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=900&q=85" alt="Professional website and digital workspace" style="width:100%;height:300px;object-fit:cover">
+    <p style="font-size:11px;margin-top:10px">A professional website can help customers find and contact your business.</p>
+   </div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="container">
+  <div class="footer-grid">
+   <div>
+    <div class="footer-brand">TRACK N BACK 4X4</div>
+    <p>An automotive and 4x4 website concept for Track N Back 4x4, Mareeba, Queensland.</p>
+   </div>
+   <div>
+    <h4>QUICK LINKS</h4>
+    <ul>
+     <li><a href="#home">Home</a></li>
+     <li><a href="#about">About</a></li>
+     <li><a href="#services">Services</a></li>
+     <li><a href="#gallery">Gallery</a></li>
+     <li><a href="#contact">Contact</a></li>
+    </ul>
+   </div>
+   <div>
+    <h4>CONTACT</h4>
+    <ul>
+     <li><a href="tel:+61491117575">+61 491 117 575</a></li>
+     <li>52 Chewko Rd, Mareeba QLD 4880, Australia</li>
+     <li><a href="https://www.facebook.com/profile.php?id=100091088228612" target="_blank" rel="noopener">Facebook</a></li>
+    </ul>
+   </div>
+  </div>
+  <div class="footer-bottom" id="7lbpme">
+
+    This sample website was developed by
+    <a href="https://technizen.in/">Technizen Solutions</a>.
+
+    <br><br>
+
+    Want a website like this for your business?
+    Contact Technizen Solutions.
+
+    <br><br>
+
+    © 2026 Technizen Solutions · Sample Website Concept
+
+  </div>
+ </div>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/61342361236" target="_blank" rel="noopener" aria-label="Contact Technizen Solutions on WhatsApp">☏</a>
+
+<div class="popup" id="techPopup">
+ <div class="popup-card">
+  <div class="popup-logo">TECHNIZEN SOLUTIONS</div>
+  <div class="popup-kicker">WEBSITE DESIGN & DEVELOPMENT</div>
+  <h2>A Website Concept Created For You.</h2>
+  <p>This is a sample website concept developed by Technizen Solutions. All rights to this sample website concept and its design are reserved by Technizen Solutions.</p>
+  <div class="popup-contact">
+   <p><a href="https://technizen.com.au/" target="_blank" rel="noopener">technizen.com.au</a></p>
+   <p><a href="https://wa.me/61342361236" target="_blank" rel="noopener">WhatsApp: +61 3 4236 1236</a></p>
+   <p><a href="https://technizen.com.au/promo" target="_blank" rel="noopener">Explore website packages</a></p>
+  </div>
+  <button class="btn" onclick="closePopup()">CONTINUE TO WEBSITE</button>
+ </div>
+</div>
+
+<script>
+function closePopup(){
+ document.getElementById("techPopup").style.display="none";
+}
+document.getElementById("techPopup").addEventListener("click",function(e){
+ if(e.target===this){closePopup();}
+});
+function toggleMenu(){
+ document.getElementById("navLinks").classList.toggle("show");
+}
+document.querySelectorAll(".navlinks a").forEach(function(link){
+ link.addEventListener("click",function(){
+  document.getElementById("navLinks").classList.remove("show");
+ });
+});
+</script>
+</body>
+</html>
